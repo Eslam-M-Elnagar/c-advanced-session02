@@ -1,0 +1,16 @@
+C:\Users\SOLOM\Downloads\c-advanced-session02\bin\Debug\net8.0\c-advanced-session02.exe
+C:\Users\SOLOM\Downloads\c-advanced-session02\bin\Debug\net8.0\c-advanced-session02.deps.json
+C:\Users\SOLOM\Downloads\c-advanced-session02\bin\Debug\net8.0\c-advanced-session02.runtimeconfig.json
+C:\Users\SOLOM\Downloads\c-advanced-session02\bin\Debug\net8.0\c-advanced-session02.runtimeconfig.dev.json
+C:\Users\SOLOM\Downloads\c-advanced-session02\bin\Debug\net8.0\c-advanced-session02.dll
+C:\Users\SOLOM\Downloads\c-advanced-session02\bin\Debug\net8.0\c-advanced-session02.pdb
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.AssemblyInfoInputs.cache
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.AssemblyInfo.cs
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.csproj.CoreCompileInputs.cache
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.dll
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\refint\c-advanced-session02.dll
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.pdb
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanced-session02.genruntimeconfig.cache
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\ref\c-advanced-session02.dll
+C:\Users\SOLOM\Downloads\c-advanced-session02\obj\Debug\net8.0\c-advanc.1438F796.Up2Date
